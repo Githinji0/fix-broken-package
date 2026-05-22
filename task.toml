@@ -1,0 +1,11 @@
+[task]
+name = "fix-broken-pypackage"
+domain = "software-engineering"
+description = "Fix a broken Python package so it installs, imports, and exposes its CLI entry point correctly."
+version = "1.0.0"
+
+[resources]
+timeout = 300
+cpu = 1
+memory = "2g"
+disk = "5g"

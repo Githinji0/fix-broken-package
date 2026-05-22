@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "broken_pkg"
+version = "0.1.0"
+description = "A package that needs fixing"
+requires-python = ">=3.8"
+dependencies = []
+
+[project.scripts]
+broken-pkg = "broken_pkg.cli:nonexistent_main"
+
+[tool.setuptools.packages.find]
+where = ["."]

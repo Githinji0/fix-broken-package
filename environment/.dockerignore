@@ -1,0 +1,7 @@
+tests/
+solution/
+*.zip
+__pycache__/
+*.pyc
+*.pyo
+.git/
